@@ -1,6 +1,6 @@
-# 소아 심잡음 분류 (PhysioNet Challenge 2022 Task 1) — 6조 코드·모델
+# 소아 심잡음 분류 (PhysioNet Challenge 2022 Task 1) — 코드·모델
 
-딥러닝프로그래밍 6조 (이선형, 이태오, 유재원). 공개 학습 데이터 942명으로 Present / Unknown / Absent 를 환자 단위로 분류.
+공개 학습 데이터 942명으로 Present / Unknown / Absent 를 환자 단위로 분류.
 세 폴더는 진행 순서대로 **베이스라인 재현 → SVDD 시도(실패) → MIL 개선 모델**이다.
 
 ## 결과 요약 (공개 942명, 환자 단위 5-fold, 분할 StratifiedKFold(5, shuffle=True, random_state=2022))
