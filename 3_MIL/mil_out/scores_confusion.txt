@@ -1,0 +1,25 @@
+argmax 판정, 5-fold 검증 환자 합계 (행=정답, 열=예측)
+
+[seed0]
+           Present  Unknown   Absent
+Present        150        6       23
+Unknown          7       27       34
+Absent          24       35      636
+
+[seed1]
+           Present  Unknown   Absent
+Present        150        5       24
+Unknown          8       23       37
+Absent          25       33      637
+
+[seed2]
+           Present  Unknown   Absent
+Present        147        5       27
+Unknown          9       24       35
+Absent          22       37      636
+
+[ensemble_seed0-2]
+           Present  Unknown   Absent
+Present        150        5       24
+Unknown          8       23       37
+Absent          22       36      637

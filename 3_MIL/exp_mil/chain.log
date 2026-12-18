@@ -1,0 +1,13 @@
+done exp_mil/no_seg folds 1 2 3 4: 
+exp_results.md 갱신
+done exp_mil/no_hw folds 0: 
+done exp_mil/no_hw folds 1 2 3 4: 
+exp_results.md 갱신
+done exp_mil/noise_aug folds 0: 
+done exp_mil/noise_aug folds 1 2 3 4: 
+exp_results.md 갱신
+done exp_mil/attn folds 0: 
+done exp_mil/attn folds 1 2 3 4: 
+exp_results.md 갱신
+exp_results.md 갱신
+ALL_DONE

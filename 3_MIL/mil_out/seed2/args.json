@@ -1,0 +1,21 @@
+{
+  "cache": "mil_cache.pt",
+  "out": "mil_out",
+  "fold": "all",
+  "seed": 2,
+  "epochs": 60,
+  "batch": 16,
+  "crop": 8,
+  "lr": 0.002,
+  "wd": 0.01,
+  "cw": [
+    3.0,
+    3.0,
+    1.0
+  ],
+  "w_rec": 0.5,
+  "w_seg": 0.3,
+  "ema": 0.995,
+  "workers": 0,
+  "save_model": false
+}

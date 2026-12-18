@@ -1,0 +1,15 @@
+{
+  "data_folder": "training_data",
+  "out_folder": "svdd_out",
+  "fold": "0",
+  "batch": 24,
+  "workers": 4,
+  "ep1": 30,
+  "ep2": 100,
+  "patience": 20,
+  "lr": 0.001,
+  "wd": 0.0005,
+  "gamma": 0.0,
+  "lam": 1.0,
+  "eps": 0.1
+}
